@@ -298,12 +298,17 @@ a {
   color: #42b983;
 }
 .pos{
-  min-width: 1400px;
+  min-width: 1100px;
+  padding: 18px;
+  background: #f4f6f8;
+  color: #303b46;
 }
 .pos-order{
 }
 .div-btn{
-  margin-top: 10px;
+  margin-top: 12px;
+  padding: 10px;
+  background: #fff;
 }
 .title{
       height: 20px;
@@ -314,11 +319,18 @@ a {
   .often-goods-list ul li{
     list-style: none;
     float:left;
-    border:1px solid #E5E9F2;
-    padding:10px;
-    margin:5px;
+    border:1px solid #e5e9f2;
+    border-radius: 8px;
+    padding:12px 16px;
+    margin:6px;
     background-color:#fff;
+    box-shadow: 0 2px 8px rgba(31, 45, 61, .06);
+    transition: transform .15s ease, box-shadow .15s ease;
     cursor: pointer;
+  }
+  .often-goods-list ul li:hover, .cookList li:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(31, 45, 61, .12);
   }
   .o-price{
     color:#58B7FF; 
@@ -331,11 +343,14 @@ a {
       list-style: none;
       width:200px;
       height: 200px;
-      border:1px solid black;
+      border:1px solid #e5e9f2;
+      border-radius: 10px;
       height: auto;
       overflow: hidden;
       background-color:#fff;
-      padding: 2px;
+      padding: 8px;
+      box-shadow: 0 2px 8px rgba(31, 45, 61, .06);
+      transition: transform .15s ease, box-shadow .15s ease;
       float:left;
       margin: 2px;
       cursor: pointer;
@@ -353,6 +368,7 @@ a {
     width: 100px;
     height: 100px;
     overflow: hidden;
+    border-radius: 7px;
 }
 .foodImg img{
     width: 100%;
@@ -363,12 +379,15 @@ a {
     width: 118px;
     font-size: 18px;
     padding-left:;
-    color:brown;
+    color:#303b46;
+    font-weight: 600;
 
 }
 .foodPrice{
     font-size: 16px;
     padding-left:35%;
     padding-top:10px;
+    color:#e67e22;
+    font-weight: 600;
 }
 </style>
